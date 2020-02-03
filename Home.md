@@ -1,7 +1,7 @@
 **### Quick places App**
 App to help user store your interesting places
 
-Here is some pictures of this app: 1/
+Here is some pictures of this app:
 
 Account login: username: 123 password: 123
 
